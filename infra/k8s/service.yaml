@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sweet-rakesh-2cd6443655-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: sweet-rakesh-2cd6443655
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
